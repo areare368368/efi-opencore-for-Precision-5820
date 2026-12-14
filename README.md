@@ -8,3 +8,4 @@ Load default bios
 Disable secure boot
 Enable above 4g
 SATA mode is AHCI
+IM using Xeon W-2135 cpu ; 2080 ti gpu
